@@ -1,0 +1,2 @@
+Path found: ['A', 'E', 'D', 'G']
+Path cost: 10
